@@ -57,8 +57,9 @@
       values = window.cachedLowSpecData.values;
       title = window.cachedLowSpecData.title;
     } else {
-      labels = ['항목 A', '항목 B', '항목 C', '항목 D', '항목 E'];
-      values = [28, 45, 19, 36, 52];
+      // No default data – show empty chart when no upload
+      labels = [];
+      values = [];
     }
 
     const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
